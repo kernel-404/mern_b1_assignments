@@ -1,0 +1,112 @@
+body {
+ background: #f7f7f7;
+ font-family: Impact, 'Arial Black', sans-serif;
+ margin:0;
+ padding:0;
+ color: #111;
+}
+
+.head-section {
+ background: #000;
+ color: white;
+ text-align:center;
+ padding: 60px 20px;
+}
+
+.small-text {
+ font-size: 1.2em;
+ color: #ccc;
+ letter-spacing: 1px;
+}
+
+.about-part {
+ padding: 60px 20px;
+ max-width: 900px;
+ margin: auto;
+}
+
+.row-box {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 25px;
+ align-items: flex-start;
+}
+
+.text-area {
+ flex: 1;
+ min-width: 250px;
+}
+
+.img1 {
+ flex: 1;
+ min-width: 250px;
+ height: 200px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.picbox {
+ background: #ddd;
+ color: #444;
+ text-align: center;
+ font-size: 14px;
+ padding: 20px;
+}
+
+.part-two {
+ background: #111;
+ color: white;
+ padding: 60px 20px;
+}
+
+.project-wrap {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 15px;
+ justify-content: space-between;
+}
+
+.box {
+ background: #000;
+ color: #fff;
+ padding: 20px;
+ border: 1px solid #333;
+ flex: 1 1 40%;
+ min-width: 220px;
+}
+
+.box:hover {
+ background: #333;
+}
+
+.contact-me {
+ background: #f7f7f7;
+ color: #111;
+ padding: 60px 20px;
+ max-width: 900px;
+ margin: auto;
+}
+
+.end-bit {
+ background: #000;
+ color: white;
+ text-align: center;
+ padding: 40px;
+}
+
+a {
+ color: #000;
+ text-decoration: none;
+}
+a:hover {
+ text-decoration: underline;
+}
+
+.crop-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 20% 40%;
+  border-radius: 4px;
+}
